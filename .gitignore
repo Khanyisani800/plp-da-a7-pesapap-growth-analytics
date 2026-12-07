@@ -1,5 +1,7 @@
 *.db
-users.csv
-transactions.csv
-experiment.csv
+*.sqlite
+*.sqlite3
+*.csv
+__pycache__/
+*.py[cod]
 .ipynb_checkpoints/
